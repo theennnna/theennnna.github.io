@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anna Liu | Accounting & Finance</title>
+<style>
+  :root{
+    --bg:#ffffff; --panel:#f6f8fa; --text:#1f2328; --muted:#59636e; --line:#d8dee4;
+    --accent:#1f4e79; --accent-soft:#e8f0f8; --tag:#eef1f4;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0d1117; --panel:#161b22; --text:#e6edf3; --muted:#9198a1; --line:#30363d;
+      --accent:#79b8ff; --accent-soft:#1b2a3a; --tag:#21262d; }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+  a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
+  nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+  nav .wrap{display:flex;gap:20px;align-items:center;overflow-x:auto;padding:12px 16px;max-width:1040px;margin:0 auto}
+  nav .brand{font-weight:700;color:var(--text);white-space:nowrap;margin-right:auto}
+  nav a{white-space:nowrap;font-size:15px}
+  .layout{max-width:1040px;margin:0 auto;padding:32px 16px;display:grid;grid-template-columns:240px 1fr;gap:48px}
+  aside{position:sticky;top:76px;align-self:start}
+  .avatar{width:120px;height:120px;border-radius:50%;background:var(--accent-soft);color:var(--accent);
+    display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:700;margin-bottom:14px}
+  aside h2{margin:0;font-size:22px} aside p{margin:6px 0;color:var(--muted);font-size:14px}
+  aside ul{list-style:none;padding:0;margin:14px 0 0;font-size:14px} aside li{margin:6px 0}
+  main section{padding-bottom:28px;margin-bottom:28px;border-bottom:1px solid var(--line)}
+  main section:last-child{border-bottom:0}
+  h1{font-size:34px;line-height:1.2;margin:0 0 6px}
+  h3.sec{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}
+  .lead{font-size:18px;color:var(--muted);margin:0 0 16px}
+  .targets{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;padding:0;list-style:none}
+  .targets li{background:var(--accent-soft);color:var(--accent);padding:4px 12px;border-radius:999px;font-size:14px;font-weight:600}
+  .btns{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{border:1px solid var(--accent);padding:8px 16px;border-radius:6px;font-weight:600;font-size:15px}
+  .btn.primary{background:var(--accent);color:var(--bg)}
+  .item{margin-bottom:22px} .item:last-child{margin-bottom:0}
+  .item-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px}
+  .item h4{margin:0;font-size:17px} .when{color:var(--muted);font-size:14px}
+  .item .role{color:var(--muted);font-size:15px;margin:2px 0 6px}
+  .item ul{margin:6px 0 0;padding-left:20px}
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column}
+  .card h4{margin:0 0 6px;font-size:17px}
+  .card p{margin:0 0 10px;font-size:15px}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+  .tags span{background:var(--tag);border-radius:4px;padding:2px 8px;font-size:12px;color:var(--muted)}
+  .card .links{margin-top:auto;font-size:14px;display:flex;gap:14px}
+  .skills{display:grid;grid-template-columns:140px 1fr;gap:6px 16px;margin:0}
+  .skills dt{font-weight:600} .skills dd{margin:0}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:24px 16px;border-top:1px solid var(--line)}
+  @media (max-width:760px){
+    .layout{grid-template-columns:1fr;gap:24px;padding-top:24px}
+    aside{position:static;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+    .avatar{width:80px;height:80px;font-size:28px;margin:0}
+    aside ul{width:100%;display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:4px} aside li{margin:0}
+    h1{font-size:28px}
+    .skills{grid-template-columns:1fr} .skills dd{margin-bottom:8px}
+  }
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">Anna Liu</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Projects</a>
+  <a href="#leadership">Leadership</a>
+  <a href="#skills">Skills</a>
+  <a href="#contact">Contact</a>
+</div></nav>
+
+<div class="layout" id="top">
+  <!-- Photo + Profile -->
+  <aside>
+    <div class="avatar" aria-hidden="true">AL</div>
+    <div>
+      <h2>Anna Liu</h2>
+      <p>BBA (Accounting &amp; Finance)<br>The University of Hong Kong, 2027</p>
+      <p>Hong Kong</p>
+    </div>
+    <ul>
+      <li><a href="#">Résumé (PDF)</a></li> <!-- Add link to your PDF resume here -->
+      <li><a href="#">LinkedIn</a></li> <!-- Add link to your LinkedIn here -->
+      <li><a href="https://github.com/yourusername">GitHub</a></li> <!-- Replace 'yourusername' -->
+      <li><a href="#contact">Email</a></li>
+    </ul>
+  </aside>
+
+  <main>
+    <!-- Hero Section -->
+    <section>
+      <h1>Hi, I'm Anna.</h1>
+      <p class="lead">Final-year Accounting &amp; Finance student at HKU. I leverage data analytics and financial acumen to drive insights for strategic decision-making.</p>
+      <ul class="targets">
+        <li>Corporate Finance</li>
+        <li>Data Analytics</li>
+        <li>Audit &amp; Assurance</li>
+      </ul>
+      <div class="btns">
+        <a class="btn primary" href="#">Download Résumé (PDF)</a>
+        <a class="btn" href="#">LinkedIn</a>
+        <a class="btn" href="#contact">Email Me</a>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+      <h3 class="sec">Experience</h3>
+      <div class="item">
+        <div class="item-head"><h4>Hong Kong Jockey Club</h4><span class="when">Jun 2026 - Jul 2026</span></div>
+        <p class="role">Finance Summer Intern</p>
+        <ul>
+          <li>Compiled statutory Steward Interests disclosure returns for HKJC Football Betting Limited to ensure regulatory accuracy.</li>
+          <li>Supported the preparation and analysis of the Group's annual report to synthesize insights for executive-level decision-making.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head"><h4>Education Bureau, HKSAR Government</h4><span class="when">Jul 2025 - Aug 2025</span></div>
+        <p class="role">Finance Summer Intern</p>
+        <ul>
+          <li>Performed data entry and audited school accounts to identify discrepancies and improve data integrity.</li>
+          <li>Ensured full compliance with financial regulations and maintained strict confidentiality of sensitive information.</li>
+        </ul>
+      </div>
+      <div class="item">
+        <div class="item-head"><h4>Knowledge Exchange Office, HKU</h4><span class="when">Jun 2025 - Jul 2025</span></div>
+        <p class="role">Research Summer Intern</p>
+        <ul>
+          <li>Analyzed KPIs of the HKU KE Annual Report to translate operational data into management insights.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h3 class="sec">Projects</h3>
+      <div class="cards">
+        <!-- ACCT 3112 Project Card -->
+        <article class="card">
+          <h4>Board Tenure &amp; Firm Performance</h4>
+          <div class="tags"><span>R</span><span>tidyverse</span><span>fixest</span><span>WRDS</span></div>
+          <p>Does board tenure impact firm profitability and earnings quality? I merged ISS, CRSP, and Compustat data to analyze optimal tenure and board refreshment effects.</p>
+          <p><strong>Finding:</strong> Board refreshment yields positive stock returns, but optimal average tenure is not statistically significant.</p>
+          <div class="links">
+            <!-- Replace the '#' with your actual GitHub Pages link for the project -->
+            <a href="#">Live report</a>
+            <!-- Replace the '#' with your actual GitHub repo link -->
+            <a href="#">Code on GitHub</a>
+          </div>
+        </article>
+        
+        <article class="card">
+          <h4>Business Consulting Practicum</h4>
+          <div class="tags"><span>Market Analysis</span><span>Strategy</span></div>
+          <p>Served as a student consultant for a local skincare company's rebranding project. Analyzed market data to develop actionable recommendations.</p>
+          <p><strong>Finding:</strong> Created tailored taglines that were successfully leveraged by the client.</p>
+        </article>
+
+        <article class="card">
+          <h4>HKSI Institute Case Competition</h4>
+          <div class="tags"><span>ESG</span><span>Team Leadership</span></div>
+          <p>Identified real-world ESG investment challenges and structured a clear problem diagnosis to deliver a coherent proposal.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section id="leadership">
+      <h3 class="sec">Leadership</h3>
+      <div class="item">
+        <div class="item-head"><h4>Neighbourhood First Reunion Lunch</h4><span class="when">Nov 2023 - Jan 2024</span></div>
+        <p class="role">Youth Preparatory Committee</p>
+        <ul>
+          <li>Elected to the Youth Preparatory Committee and managed engagement of over 200 residents in Tsuen Wan.</li>
+          <li>Led a team to plan and coordinate complex event logistics while demonstrating stakeholder-management skills.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+      <h3 class="sec">Skills &amp; Qualifications</h3>
+      <dl class="skills">
+        <dt>Data &amp; Coding</dt><dd>R, Power BI, Natural Language Processing (NLP)</dd>
+        <dt>Tools</dt><dd>Microsoft Office (Advanced Excel), Canva</dd>
+        <dt>Languages</dt><dd>English (IELTS: 7), Cantonese (DSE: 5*), Mandarin</dd>
+        <dt>Honours</dt><dd>Dean's Honours List, HKU Business School Future Leader Scholarship</dd>
+      </dl>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h3 class="sec">Contact</h3>
+      <p>I'm currently looking for graduate opportunities starting in 2027. The fastest way to reach me is by email: <a href="mailto:liuanna1113@gmail.com">liuanna1113@gmail.com</a> or by mobile at +852 6188 9377.</p>
+    </section>
+  </main>
+</div>
+
+<footer>Built with GitHub Pages. Last updated November 2026.</footer>
+</body>
+</html>
